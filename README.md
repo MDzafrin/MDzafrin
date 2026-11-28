@@ -25,6 +25,10 @@ Fullstack developer, currently living in Indonesia
 
 
 
-<div align="center">
+<!-- <div align="center">
 ![overlord](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm9mdTlucnFjYmI2MHk5a2loM3Y1OW5qeTRsZTd5MmFoOTV6OGt0ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ew3CmRvP3arMQ/giphy.gif)
+</div> -->
+
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm9mdTlucnFjYmI2MHk5a2loM3Y1OW5qeTRsZTd5MmFoOTV6OGt0ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ew3CmRvP3arMQ/giphy.gif" width="500" alt="Overlord">
 </div>
