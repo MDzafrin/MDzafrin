@@ -1,7 +1,7 @@
 
 
-<!--
-**MDzafrin/MDzafrin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+<!-- **MDzafrin/MDzafrin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 
 
@@ -14,13 +14,15 @@ Here are some ideas to get you started:
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ Fun fact: ... -->
+
 
 ## Hi There
 ---
 Welcome to my page!
+
 I'm Dzafrin 
+
 Fullstack developer, currently in Indonesia 
 
 ![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm9mdTlucnFjYmI2MHk5a2loM3Y1OW5qeTRsZTd5MmFoOTV6OGt0ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ew3CmRvP3arMQ/giphy.gif)
