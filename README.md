@@ -17,10 +17,14 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ... -->
 
 
-## Hi There
----
-Welcome to my page!  
-I'm Dzafrin   
-Fullstack developer, currently in Indonesia 🇮🇩   
+![Banner](img/github-header-banner.png)
 
-![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm9mdTlucnFjYmI2MHk5a2loM3Y1OW5qeTRsZTd5MmFoOTV6OGt0ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ew3CmRvP3arMQ/giphy.
+Welcome to my page!  
+Fullstack developer, currently living in Indonesia  
+
+
+
+
+
+![overlord](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm9mdTlucnFjYmI2MHk5a2loM3Y1OW5qeTRsZTd5MmFoOTV6OGt0ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ew3CmRvP3arMQ/giphy.gif)
+
