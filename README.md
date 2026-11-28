@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ... -->
 
 
-![Banner](img/github-header-banner.png)
+![Banner](img/github-header-banner-2.png)
 
 Welcome to my page!  
 Fullstack developer, currently living in Indonesia  
