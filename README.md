@@ -20,9 +20,10 @@ Here are some ideas to get you started:
 ![Banner](img/github-header-banner-2.png)
 
 <div align="center">
-  Welcome to my page!  
+  Welcome to my page!    
   Fullstack developer, currently living in Indonesia  
 </div>
+
 
 ### Things I code with
 ---
@@ -38,9 +39,22 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
 </div>
 
-### Connect With Me
+<div align="center">
+  <h3>Connect With Me</h3>
+</div>
+
 ---
-[![Instagram](https://skillicons.dev/icons?i=instagram&theme=light)](https://instagram.com/mdzafrinal_ghfry) [![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=light)](https://www.linkedin.com/in/muhammaddzafrin/)
+
+<!-- [![Instagram](https://skillicons.dev/icons?i=instagram&theme=light)](https://instagram.com/mdzafrinal_ghfry) [![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=light)](https://www.linkedin.com/in/muhammaddzafrin/) -->
+
+<p align="center">
+  <a href="https://instagram.com/mdzafrinal_ghfry">
+    <img src="https://skillicons.dev/icons?i=instagram" />
+  </a>
+  <a href="https://www.linkedin.com/in/muhammaddzafrin/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+</p>
 
 
 
