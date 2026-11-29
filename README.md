@@ -19,9 +19,10 @@ Here are some ideas to get you started:
 
 ![Banner](img/github-header-banner-2.png)
 
-
-Welcome to my page!  
-Fullstack developer, currently living in Indonesia  
+<div align="center">
+  Welcome to my page!  
+  Fullstack developer, currently living in Indonesia  
+</div>
 
 ### Things I code with
 ---
@@ -39,7 +40,7 @@ Fullstack developer, currently living in Indonesia
 
 ### Connect With Me
 ---
-[![Instagram](https://skillicons.dev/icons?i=instagram&theme=light)](https://instagram.com/mdzafrinal_ghfry) [![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=light)](www.linkedin.com/in/muhammaddzafrin)
+[![Instagram](https://skillicons.dev/icons?i=instagram&theme=light)](https://instagram.com/mdzafrinal_ghfry) [![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=light)](https://www.linkedin.com/in/muhammaddzafrin/)
 
 
 
