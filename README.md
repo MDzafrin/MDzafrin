@@ -5,8 +5,10 @@
   Welcome to my page! Fullstack developer and student at Politeknik ATMI, currently living in Indonesia  
 </div>
 
+<div center="align">
+  <h3>Things I code with</h3>
+</div>
 
-### Things I code with
 ---
 
 <div align="center">
@@ -38,11 +40,22 @@
 </p>
 
 
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/MDzafrin/MDzafrin/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/MDzafrin/MDzafrin/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=false&order=2" height="150" alt="languages graph"  />
+</div>
+
+###
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MDzafrin/MDzafrin/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MDzafrin/MDzafrin/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/MDzafrin/MDzafrin/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
 
 
-<!-- <div align="center">
-![overlord](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm9mdTlucnFjYmI2MHk5a2loM3Y1OW5qeTRsZTd5MmFoOTV6OGt0ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ew3CmRvP3arMQ/giphy.gif)
-</div> -->
 
 <div align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm9mdTlucnFjYmI2MHk5a2loM3Y1OW5qeTRsZTd5MmFoOTV6OGt0ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ew3CmRvP3arMQ/giphy.gif" width="500" alt="Overlord">
