@@ -23,7 +23,9 @@ Here are some ideas to get you started:
 Welcome to my page!  
 Fullstack developer, currently living in Indonesia  
 
-#### Things I code with  
+### Things I code with
+---
+
 <div>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
@@ -34,6 +36,11 @@ Fullstack developer, currently living in Indonesia
   <img src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
 </div>
+
+### Connect With Me
+---
+[![My Skills](https://skillicons.dev/icons?i=instagram,linkedin&theme=light)](https://skillicons.dev)
+
 
 
 <!-- <div align="center">
