@@ -39,7 +39,8 @@ Fullstack developer, currently living in Indonesia
 
 ### Connect With Me
 ---
-[![My Skills](https://skillicons.dev/icons?i=instagram,linkedin&theme=light)](https://skillicons.dev)
+[![Instagram](https://skillicons.dev/icons?i=instagram&theme=light)](https://instagram.com/mdzafrinal_ghfry) [![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=light)](www.linkedin.com/in/muhammaddzafrin)
+
 
 
 
